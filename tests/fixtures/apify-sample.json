@@ -1,0 +1,51 @@
+[
+  {
+    "placeId": "ChIJ-dakar-001",
+    "title": "Restaurant Le Plateau",
+    "categoryName": "Restaurant",
+    "address": "12 Avenue Léopold Sédar Senghor, Dakar",
+    "city": "Dakar",
+    "countryCode": "SN",
+    "phone": "+221 77 458 21 90",
+    "phoneUnformatted": "774582190",
+    "emails": ["contact@leplateau.sn"],
+    "facebooks": ["https://facebook.com/leplateaudakar"],
+    "instagrams": ["https://instagram.com/leplateaudakar"],
+    "totalScore": 4.6,
+    "reviewsCount": 142,
+    "url": "https://maps.google.com/?cid=101",
+    "location": { "lat": 14.668, "lng": -17.434 }
+  },
+  {
+    "placeId": "ChIJ-dakar-001",
+    "title": "Restaurant Le Plateau (Doublon)",
+    "categoryName": "Restaurant",
+    "phoneUnformatted": "774582190"
+  },
+  {
+    "placeId": "ChIJ-dakar-002",
+    "title": "Kiosque Sans Contact",
+    "categoryName": "Kiosque",
+    "address": "Rue 10, Dakar",
+    "city": "Dakar",
+    "countryCode": "SN"
+  },
+  {
+    "placeId": "ChIJ-dakar-003",
+    "title": "Fermé Définitivement",
+    "categoryName": "Restaurant",
+    "phoneUnformatted": "771112233",
+    "permanentlyClosed": true
+  },
+  {
+    "placeId": "ChIJ-abidjan-004",
+    "title": "Boulangerie Cocody",
+    "categoryName": "Boulangerie",
+    "city": "Abidjan",
+    "countryCode": "CI",
+    "phoneUnformatted": "0708421930",
+    "website": "https://boulangerie-cocody.ci",
+    "totalScore": 3.7,
+    "reviewsCount": 28
+  }
+]
